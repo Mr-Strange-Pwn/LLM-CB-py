@@ -1,0 +1,5 @@
+.env
+.venv
+chatbot_memory.db
+chatbot_memory.db-shm
+chatbot_memory.db-wal

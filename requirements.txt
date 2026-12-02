@@ -1,0 +1,14 @@
+langchain==1.2.10
+langchain-core>=1.2.0
+google-genai==1.65.0
+langchain-google-genai==4.2.1
+ollama==0.6.1
+langchain-ollama==1.0.1
+langchain-community==0.4.1
+langchain-tavily>=0.1.5
+tavily-python>=0.5.0
+gradio==6.8.0
+langgraph
+langgraph-prebuilt>=1.0.8
+langgraph-checkpoint-sqlite==3.0.3
+python-dotenv==1.2.2
